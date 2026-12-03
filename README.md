@@ -9,12 +9,16 @@ Build RH model-atom files from atomic databases for a selected species, ion stag
 1. Choose an element and one or more ion stages.
 2. Enter the wavelength interval in **vacuum nm**.
 3. **Load wavelength range** selects every matching database record across all pages. Review or deselect individual records if needed. There is no oscillator-strength cutoff or automatic importance ranking.
-4. Inspect assembled levels, radiative rows, continuum/collision coverage, numerical settings and missing data.
-5. Download the RH draft and its complete JSON data/provenance report. Unresolved selections remain downloadable as recipes; structural inconsistencies prevent atom export.
+4. Click **Build RH input file (.atom)** beside the selection controls or at the top of **Selected transitions**. The browser downloads a file such as `Mg_RH_DRAFT.atom`.
+5. The build result provides permanent download links for the generated atom and its JSON data report. Inspect levels, rates, numerical settings and missing data there. Unresolved selections remain downloadable as recipes; structural inconsistencies prevent atom export.
 
 The public snapshot contains **40,706 NIST records for 17 species**, spanning 90–1000vacuum nm: H, He, C, N, O, Na, Mg, Al, Si, S, K, Ca, Ti, Fe, Ni, Sr and Ba. It covers I–II for most species, H I, C I–IV, O I–III and Fe I–III. The interface shows the ion/range coverage explicitly. This is the set returned by NIST ASD, not a claim that every physically possible line has been measured or catalogued.
 
 Large queries are recursively divided into wavelength intervals before combining records, preventing page-size truncation. Fe I–III contributes 22,000 records. Raw responses, exact query parameters, source references, checksums and retrieval timestamps are included.
+
+## Direct RH export in v0.4.1
+
+The visible Build button generates and downloads the atom directly; there is no acknowledgment checkbox to find. A missing continuum/collision process is reported as missing data in an unvalidated draft. Structural/data errors still prevent an invalid file from being exported and are displayed beside the build result using ion/wavelength names. Changing selections or numerical settings invalidates old file links so they cannot be mistaken for the new selection.
 
 ## Atomic data, not RH templates
 
